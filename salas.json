@@ -1,0 +1,52 @@
+[
+  {
+    "id": "103",
+    "capacidade_maxima": 10,
+    "referencial": "Primeiro Andar"
+  },
+  {
+    "id": "203",
+    "capacidade_maxima": 25,
+    "referencial": "Segundo Andar"
+  },
+  {
+    "id": "204",
+    "capacidade_maxima": 18,
+    "referencial": "Segundo Andar"
+  },
+  {
+    "id": "211",
+    "capacidade_maxima": 33,
+    "referencial": "Segundo Andar"
+  },
+  {
+    "id": "212",
+    "capacidade_maxima": 40,
+    "referencial": "Segundo Andar"
+  },
+  {
+    "id": "309",
+    "capacidade_maxima": 27,
+    "referencial": "Terceiro Andar"
+  },
+  {
+    "id": "310",
+    "capacidade_maxima": 48,
+    "referencial": "Terceiro Andar"
+  },
+  {
+    "id": "311",
+    "capacidade_maxima": 45,
+    "referencial": "Terceiro Andar"
+  },
+  {
+    "id": "313",
+    "capacidade_maxima": 50,
+    "referencial": "Terceiro Andar"
+  },
+  {
+    "id": "318",
+    "capacidade_maxima": 28,
+    "referencial": "Terceiro Andar"
+  }
+]

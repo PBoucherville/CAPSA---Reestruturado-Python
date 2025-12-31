@@ -1,0 +1,86 @@
+[
+  {
+    "id": "105",
+    "capacidade_maxima": 18,
+    "tipo": "informatica",
+    "referencial": "Primeiro Andar - Laboratório de Desenho"
+  },
+  {
+    "id": "202",
+    "capacidade_maxima": 12,
+    "tipo": "hidraulica",
+    "referencial": "Primeiro Andar - Laboratório de Hidráulica"
+  },
+  {
+    "id": "208",
+    "capacidade_maxima": 15,
+    "tipo": "instalacoes_eletricas",
+    "referencial": "Primeiro Andar - Laboratório de Instalações Elétricas"
+  },
+  {
+    "id": "209",
+    "capacidade_maxima": 15,
+    "tipo": "maquinas_eletricas",
+    "referencial": "Segundo Andar - Máquinas Elétricas"
+  },
+  {
+    "id": "210",
+    "capacidade_maxima": 15,
+    "tipo": "acion",
+    "referencial": "Segundo Andar - Laboratório de Acion"
+  },
+  {
+    "id": "213",
+    "capacidade_maxima": 15,
+    "tipo": "mecanica",
+    "referencial": "Segundo Andar - Laboratório de Mecânica"
+  },
+  {
+    "id": "215",
+    "capacidade_maxima": 14,
+    "tipo": "metr",
+    "referencial": "Segundo Andar - Laboratório de Metr."
+  },
+  {
+    "id": "214",
+    "capacidade_maxima": 25,
+    "tipo": "informatica",
+    "referencial": "Segundo Andar - Computadores"
+  },
+  {
+    "id": "314",
+    "capacidade_maxima": 15,
+    "tipo": "eletronica",
+    "referencial": "Terceiro Andar - Laboratório de Elétrica"
+  },
+  {
+    "id": "315",
+    "capacidade_maxima": 15,
+    "tipo": "eletronica",
+    "referencial": "Terceiro Andar - Laboratório de Elétrica"
+  },
+  {
+    "id": "316",
+    "capacidade_maxima": 15,
+    "tipo": "clp",
+    "referencial": "Terceiro Andar - Laboratório de CLP"
+  },
+  {
+    "id": "317",
+    "capacidade_maxima": 15,
+    "tipo": "quimica",
+    "referencial": "Terceiro Andar - Laboratório de Química"
+  },
+  {
+    "id": "319C",
+    "capacidade_maxima": 20,
+    "tipo": "informatica",
+    "referencial": "Terceiro Andar - Computadores"
+  },
+  {
+    "id": "319D",
+    "capacidade_maxima": 15,
+    "tipo": "informatica",
+    "referencial": "Terceiro Andar - Computadores"
+  }
+]

@@ -1,0 +1,1359 @@
+[
+  {
+    "id": "INST_IND",
+    "nome": "Instr. Industrial",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ENR_SOL_FOT",
+    "nome": "T.E. Energia Solar Fotovoltaca",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "SEP",
+    "nome": "S.E.P.",
+    "dias_semana": [
+      "quinta",
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "TR_REP_SS",
+    "nome": "Tr Rep Ss",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELETROMAG",
+    "nome": "Eletromag",
+    "dias_semana": [
+      "terca",
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELET_ANA",
+    "nome": "Eletrônica Analógica II",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INS_ELET",
+    "nome": "Instalações Elétricas",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MED_ELET",
+    "nome": "Medidas Elétricas",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "EQUA_DIF",
+    "nome": "Equações Diferentes",
+    "dias_semana": [
+      "segunda",
+      "terca",
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MET_CIEN",
+    "nome": "Met. Científica",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CIR_ELET",
+    "nome": "Circuitos Elétricos II",
+    "dias_semana": [
+      "terca",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INT_ECON",
+    "nome": "Introdução a Economia",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "EQ_DIF_ORD",
+    "nome": "Equações Diferentes Ordinárias",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FUN_OFT",
+    "nome": "Fundamentos de O.F.T",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INT_ENG_SEG",
+    "nome": "Introdução a Engenharia Segura",
+    "dias_semana": [
+      "quinta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CAL_FUN_VAR",
+    "nome": "Cálculo Funções Variáveis II",
+    "dias_semana": [
+      "quinta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CIR_ELET_2",
+    "nome": "Circuitos Elétricos",
+    "dias_semana": [
+      "segunda",
+      "terca",
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELET_ANA_2",
+    "nome": "Eletrônica Analógica",
+    "dias_semana": [
+      "segunda",
+      "quarta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "PROT_SIST",
+    "nome": "Prot Sistemas",
+    "dias_semana": [
+      "terca",
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAQ_ELET",
+    "nome": "Máquinas Elétricas",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "TDE",
+    "nome": "T.D.E.",
+    "dias_semana": [
+      "quinta",
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAT_BAS",
+    "nome": "Matemática Básica",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CAL_FUN_VAR_REA",
+    "nome": "Cálculo Função 01 Variação Real",
+    "dias_semana": [
+      "segunda",
+      "terca",
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "PROG_COM",
+    "nome": "Programa Completo I",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "CON_PROF_ENG",
+    "nome": "Contexto Prof Eng",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "GAAV",
+    "nome": "G.A.A.V.",
+    "dias_semana": [
+      "quarta",
+      "sabado"
+    ],
+    "horarios": [
+      "20:55-22:35",
+      "10:40-12:20"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "INT_SOC",
+    "nome": "Intr Sociologia",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "PSI_APL",
+    "nome": "Psicologia Aplicada",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELET_ANA_3",
+    "nome": "Eletrônica Analógica I",
+    "dias_semana": [
+      "segunda",
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FUND_HES_MAT",
+    "nome": "Fundamentos Hesit Materiais",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FUND_ELETROM",
+    "nome": "Fundamentos Eletromagnéticos",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FUND_ECNO_MAT",
+    "nome": "Fundamentos I Ecno Mat",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FIC",
+    "nome": "F.I.C",
+    "dias_semana": [
+      "segunda",
+      "quarta",
+      "quinta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAQ_TER_FLU",
+    "nome": "Máquinas Term Fluxo",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "GES_QUA",
+    "nome": "Gestão da Qualidade",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAT_FIS_APLI",
+    "nome": "Matemática e Física Aplicadas",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "GES_AMB",
+    "nome": "Gestão Ambiental",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "TEC_MAT",
+    "nome": "Tecnologia Mat",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELET_ANA_POT",
+    "nome": "Elétrica Analógica Pot",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INS_IND_ELEM_MAQ",
+    "nome": "Instr. Ind. Elem. Máquinas",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "SIS_DIG",
+    "nome": "Sistemas Digitais",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ELET_POT",
+    "nome": "Eletrônica de Potência I",
+    "dias_semana": [
+      "segunda",
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_INST_ELETR",
+    "nome": "Laboratório de Instalações Elétricas",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_MQEL",
+    "nome": "Laboratório MqEl",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_MAQ_ELET",
+    "nome": "Laboratório Máquinas Elétricas II",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_CONV_ENER",
+    "nome": "Laboratório Conv. Energia",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ACIO",
+    "nome": "Laboratório Acion",
+    "dias_semana": [
+      "terca",
+      "quinta"
+    ],
+    "horarios": [
+      "21:45-22:35",
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ACIO_ELET",
+    "nome": "Acion. Elétricos",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "SIST_ELET_POT",
+    "nome": "Sistemas Elétricos Potência I",
+    "dias_semana": [
+      "segunda",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CONT_PROC",
+    "nome": "Controle de Processos",
+    "dias_semana": [
+      "terca",
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAQ_ELET_2",
+    "nome": "Máquinas Elétricas II",
+    "dias_semana": [
+      "terca",
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_SIST_ANA",
+    "nome": "Laboratório Elétrica analógica I",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ELET_DG",
+    "nome": "Laboratório Eletrônico Dg",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_CIRC_EL",
+    "nome": "Laboratório Circuito Elétricos",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ELETR",
+    "nome": "Laboratório Eletrt",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "AUT_IND",
+    "nome": "Auto Industrial",
+    "dias_semana": [
+      "segunda"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_INST_IND",
+    "nome": "Laboratório Instalações Industrial",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CONT_HID_PNE",
+    "nome": "Controle Hidrico Pne",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "DES_AX_COM",
+    "nome": "Des Ax Com",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ROB",
+    "nome": "Robótica",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ELETROMAG",
+    "nome": "Laboratório Eletromagnético",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MET_NUM",
+    "nome": "Mét Numer",
+    "dias_semana": [
+      "segunda",
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MET_PES",
+    "nome": "Metodologia da Pesquisa",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ANA_SIST_LIN",
+    "nome": "Análise Sistemas Lineares",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "10:40-12:20"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FIL_TEC",
+    "nome": "Filosofia da Tecnologia",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "10:40-12:20"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FUND_OFT",
+    "nome": "Fundamentos de O.F.T.",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "08:40-10:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "TCCL",
+    "nome": "T.C.C.L",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "10:40-11:30"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "EST_SUP",
+    "nome": "Estágio Supervisionado",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "14:00-15:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "QUIM",
+    "nome": "Química",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "08:40-10:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "LAB_CONT_COM_ELET",
+    "nome": "Laboratório Contr Com Elétr",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "08:40-10:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "SIST_COM",
+    "nome": "Sistema de Comunicacoes",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_INST_ELET_2",
+    "nome": "Laboratório Instalações Eletrônicas",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FIS_EXP_1",
+    "nome": "Física Experimental II",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_MED",
+    "nome": "Laboratório Medidas",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "08:40-10:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FIS_EXP_2",
+    "nome": "Física Experimental I (M.O.F.T)",
+    "dias_semana": [
+      "sabado"
+    ],
+    "horarios": [
+      "10:40-12:20"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ELET_ANA_1",
+    "nome": "Laboratório Elétrico Analógico II",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_CIRC_ELET",
+    "nome": "Laboratório Circuitos Elétricos I",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_ELET_ANA_2",
+    "nome": "Laboratório Elétrico Analógico",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_CONT_PRO",
+    "nome": "Laboratório Controle Processos",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CONT_COM",
+    "nome": "T.E Controle Com",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_AUT_IND",
+    "nome": "Laboratório Aut Industrial",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_QUIM",
+    "nome": "Laboratório de Quimica",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "DTC",
+    "nome": "D.T.C",
+    "dias_semana": [
+      "quinta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "ANA_PRO_ORI",
+    "nome": "Análise Programa Orient",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_PRG",
+    "nome": "Laboratório Prg I",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 40
+  },
+  {
+    "id": "LAB_INF",
+    "nome": "Laboratório de Informática",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INST_ELET_2",
+    "nome": "Instalações Elétricas",
+    "dias_semana": [
+      "segunda",
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-19:50",
+      "19:50-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MEC_TER_RESIS_MAT",
+    "nome": "Mec.Term.Resist.Mat",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-19:50",
+      "19:50-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "PROG_APLC_MICR",
+    "nome": "Programação Aplicada pra Micr.",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "19:00-19:50",
+      "19:50-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MET_MANT_SOLD",
+    "nome": "Met. Mant. Soldagem",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-21:45",
+      "21:45-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "PROC_USI",
+    "nome": "Proc. Usigagem",
+    "dias_semana": [
+      "sexta"
+    ],
+    "horarios": [
+      "20:55-21:45",
+      "21:45-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ANALI_SIS_LINE",
+    "nome": "Analise de Sistemas Lineares",
+    "dias_semana": [
+      "segunda",
+      "sabado"
+    ],
+    "horarios": [
+      "20:55-22:35",
+      "10:40-12:20"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "CONV_ENERG",
+    "nome": "Conversão de Energia",
+    "dias_semana": [
+      "segunda",
+      "terca"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "INST_INDUS",
+    "nome": "Instrumentação Industrial",
+    "dias_semana": [
+      "terca",
+      "quarta"
+    ],
+    "horarios": [
+      "20:55-21:45",
+      "21:45-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "ESTAT",
+    "nome": "Estatística",
+    "dias_semana": [
+      "quarta",
+      "sexta"
+    ],
+    "horarios": [
+      "19:00-20:40",
+      "20:55-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "S.E.P_2",
+    "nome": "S.E.P",
+    "dias_semana": [
+      "quarta"
+    ],
+    "horarios": [
+      "19:00-19:50",
+      "19:50-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "FENO_TRANS",
+    "nome": "Fênomenos de Transporte",
+    "dias_semana": [
+      "quinta"
+    ],
+    "horarios": [
+      "20:55-21:45",
+      "21:45-22:35"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "MAQ_ELET_3",
+    "nome": "Máquinas Elétricas",
+    "dias_semana": [
+      "segunda",
+      "terca"
+    ],
+    "horarios": [
+      "20:55-22:35",
+      "19:00-20:40"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  },
+  {
+    "id": "LAB_PLC",
+    "nome": "Lab PCL",
+    "dias_semana": [
+      "terca"
+    ],
+    "horarios": [
+      "20:55-21:45"
+    ],
+    "eh_teorica": true,
+    "laboratorio_especifico": null,
+    "quantidade_alunos": 20
+  }
+]
